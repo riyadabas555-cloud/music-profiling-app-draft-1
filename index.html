@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="welcome-container" id="welcome-screen">
+        <h1>Discover Your Music</h1>
+
+        <p>
+            Music is personal. Let's explore the songs,
+            artists, and sounds that mean something to you.
+        </p>
+
+        <button id="start-button">
+            Begin Your Music Profile
+        </button>
+    </main>
+
+    <main class="welcome-container" id="questionnaire" hidden>
+        <h1>Your Music Preferences</h1>
+
+        <form id="music-form">
+            <label for="genre">1. What types of music do you enjoy?</label>
+            <select id="genre" required>
+                <option value="">Choose a genre</option>
+                <option>Jazz</option>
+                <option>Classical</option>
+                <option>Rock</option>
+                <option>Pop</option>
+                <option>Country</option>
+                <option>R&B / Soul</option>
+                <option>Multiple genres</option>
+            </select>
+
+            <label for="era">2. Which musical era do you enjoy most?</label>
+            <select id="era" required>
+                <option value="">Choose an era</option>
+                <option>1940s–1950s</option>
+                <option>1960s–1970s</option>
+                <option>1980s–1990s</option>
+                <option>2000s–2010s</option>
+                <option>Modern music</option>
+                <option>Multiple eras</option>
+            </select>
+
+            <label for="mood">3. What kind of music would you like to hear?</label>
+            <select id="mood" required>
+                <option value="">Choose a mood</option>
+                <option>Relaxing and peaceful</option>
+                <option>Upbeat and energetic</option>
+                <option>Happy and cheerful</option>
+                <option>Reflective and nostalgic</option>
+                <option>A mix of moods</option>
+            </select>
+
+            <button type="submit">Create My Music Profile</button>
+        </form>
+    </main>
+
+    <main class="welcome-container" id="results-screen" hidden>
+        <h1>Your Music Profile</h1>
+        <div id="profile-results"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
